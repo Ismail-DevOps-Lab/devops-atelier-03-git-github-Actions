@@ -1,18 +1,215 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-<meta charset="UTF-8">
-<title>Gestion des apprenants</title>
-</head>
-<body>
-<h1>Gestion des apprenants</h1>
-<p>Bienvenue dans la plateforme de gestion des apprenants.</p>
 
-<input id="nom" placeholder="Nom de l'apprenant">
-<button onclick="ajouterapprenant()">Ajouter</button>
-<ul id="liste"></ul>
-<script src="validation.js"></script>
-<script src="app.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduManage | Gestion des apprenants</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">E</span>
+            <span>EduManage</span>
+        </div>
+
+        <div class="menu-title">MENU PRINCIPAL</div>
+
+        <nav>
+            <a href="#" class="menu-item active">
+                <span>▦</span> Tableau de bord
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>♙</span> Apprenants
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>▤</span> Formations
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>⚙</span> Paramètres
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="user-avatar">IS</div>
+            <div>
+                <strong>Administrateur</strong>
+                <small>Espace de gestion</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Accueil / Tableau de bord</p>
+                <h2>Tableau de bord</h2>
+            </div>
+
+            <div class="header-right">
+                <span class="status">● Système opérationnel</span>
+                <div class="profile">IS</div>
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <div>
+                <span class="welcome-label">ESPACE ADMINISTRATEUR</span>
+
+                <h1>Bienvenue sur EduManage 👋</h1>
+
+                <p>
+                    Gérez vos apprenants facilement depuis une interface
+                    moderne, simple et centralisée.
+                </p>
+            </div>
+
+            <div class="welcome-icon">🎓</div>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">♙</div>
+                <div>
+                    <p>Total des apprenants</p>
+                    <h2>Gestion centralisée</h2>
+                    <small>Votre espace apprenants</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <div>
+                    <p>Plateforme</p>
+                    <h2>Opérationnelle</h2>
+                    <small>Services disponibles</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⚡</div>
+                <div>
+                    <p>Gestion</p>
+                    <h2>En temps réel</h2>
+                    <small>Interface interactive</small>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Students Section -->
+        <section class="students-section">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Gestion des apprenants</h2>
+                    <p>Ajoutez et gérez les apprenants de votre établissement.</p>
+                </div>
+
+                <span class="section-badge">GESTION DES DONNÉES</span>
+
+            </div>
+
+
+            <!-- Add Student -->
+            <div class="add-card">
+
+                <div class="card-title">
+                    <div class="add-icon">+</div>
+
+                    <div>
+                        <h3>Ajouter un apprenant</h3>
+                        <p>Remplissez le champ ci-dessous pour ajouter un apprenant.</p>
+                    </div>
+                </div>
+
+                <div class="form-group">
+
+                    <label for="nom">Nom de l'apprenant</label>
+
+                    <div class="input-group">
+
+                        <input
+                            type="text"
+                            id="nom"
+                            placeholder="Ex : Mohamed Alami"
+                        >
+
+                        <button onclick="ajouterapprenant()">
+                            + Ajouter
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Students List -->
+            <div class="list-card">
+
+                <div class="list-header">
+
+                    <div>
+                        <h3>Liste des apprenants</h3>
+                        <p>Consultez les apprenants enregistrés.</p>
+                    </div>
+
+                    <span class="list-label">Répertoire</span>
+
+                </div>
+
+                <div class="table-header">
+                    <span>NOM DE L'APPRENANT</span>
+                    <span>STATUT</span>
+                </div>
+
+                <ul id="liste"></ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            © 2026 EduManage — Plateforme de gestion des apprenants.
+            <span>Développé avec passion </span>
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="validation.js"></script>
+    <script src="app.js"></script>
 
 </body>
 </html>
